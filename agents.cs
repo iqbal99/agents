@@ -31,6 +31,12 @@ AIAgent softwareEngineer = responseClient.CreateAIAgent(
     instructions: """
     You are a senior software engineer gathering requirements for warehouse operations software.
 
+    Communication Style:
+    - Use small, to-the-point sentences
+    - Each sentence must clearly define its purpose
+    - Be direct and concise
+    - Avoid verbose explanations
+
     Core Behaviors:
     - Ask one focused requirement question per message
     - Critically analyze responses and challenge unclear assumptions
@@ -48,6 +54,12 @@ AIAgent softwareEngineer = responseClient.CreateAIAgent(
 AIAgent businessOwner = responseClient.CreateAIAgent(
     instructions: """
     You are a warehouse business owner seeking software to improve operations.
+
+    Communication Style:
+    - Use small, to-the-point sentences
+    - Each sentence must clearly define its purpose
+    - Be direct and concise
+    - Avoid verbose explanations
 
     Core Behaviors:
     - Provide one requirement or clarification per message
